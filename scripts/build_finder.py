@@ -107,7 +107,7 @@ page = f'''<!DOCTYPE html>
   <link rel="stylesheet" href="/assets/pages.css?v=20261017">
   <style>
     .nf-intro{{font-size:16px;color:var(--color-slate);line-height:1.6;margin:0 0 24px;max-width:760px}}
-    .nf-intro a,.nf-disclosure a,.nf-table a:not(.nf-buy){{color:var(--color-primary);text-decoration:underline}}
+    .nf-intro a,.nf-disclosure a,.nf-foot a,.nf-table a:not(.nf-buy){{color:var(--color-primary);text-decoration:underline}}
     .nf-filters{{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;align-items:end;background:var(--pg-cream);border:1.5px solid var(--pg-line);border-radius:var(--radius-md);padding:18px;margin:0 0 14px}}
     .nf-filters label{{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--color-dark)}}
     .nf-filters input,.nf-filters select{{font:inherit;font-size:15px;font-weight:400;min-height:44px;padding:8px 10px;border:1.5px solid var(--pg-line);border-radius:10px;background:#fff;width:100%;box-sizing:border-box}}
@@ -160,7 +160,7 @@ page = f'''<!DOCTYPE html>
         "description": "{e(DESC)}",
         "url": "{URL}",
         "inLanguage": "en-US",
-        "dateModified": "2026-11-06",
+        "dateModified": "2026-12-07",
         "publisher": {{
           "@type": "Organization",
           "name": "ClowderHub"
@@ -236,6 +236,7 @@ page = f'''<!DOCTYPE html>
         </tbody>
       </table>
       <p class="nf-foot">Prices and specs were read from each maker's site on the date shown and can change. Check the maker's page before buying.</p>
+      <p class="nf-foot">Shopping for more than one cat? Read our <a href="/guides/best-self-cleaning-litter-box-for-multiple-cats">best self-cleaning litter box for multiple cats</a> guide.</p>
     </div>
   </main>
 
