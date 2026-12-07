@@ -4,13 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-G1Z43N7MKG"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
 
-    gtag('config', 'G-G1Z43N7MKG');
+    if (location.hostname === 'www.clowderhub.com') {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-G1Z43N7MKG';
+      document.head.appendChild(s);
+      gtag('config', 'G-G1Z43N7MKG');
+    }
   </script>
   <title>Sam Ellery – ClowderHub Research Desk</title>
   <meta name="description" content="Sam Ellery is the pen name of the ClowderHub research desk, which compiles published manufacturer specs into dated comparisons and does not test products.">

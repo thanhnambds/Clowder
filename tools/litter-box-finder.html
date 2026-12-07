@@ -4,13 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-G1Z43N7MKG"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
 
-    gtag('config', 'G-G1Z43N7MKG');
+    if (location.hostname === 'www.clowderhub.com') {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-G1Z43N7MKG';
+      document.head.appendChild(s);
+      gtag('config', 'G-G1Z43N7MKG');
+    }
   </script>
   <title>Automatic Litter Box Finder: Filter by Maker Specs | ClowderHub</title>
   <meta name="description" content="Filter 13 automatic litter boxes by cat weight, budget, design, camera and waste drawer size. Every figure comes from the maker&#x27;s own product page, with the date we read it.">

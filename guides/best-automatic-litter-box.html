@@ -4,13 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-G1Z43N7MKG"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
 
-    gtag('config', 'G-G1Z43N7MKG');
+    if (location.hostname === 'www.clowderhub.com') {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-G1Z43N7MKG';
+      document.head.appendChild(s);
+      gtag('config', 'G-G1Z43N7MKG');
+    }
   </script>
   <title>Best Automatic Litter Boxes of 2026</title>
   <meta name="description" content="We compare three automatic litter boxes on opening size, cat weight, noise, bin life and price, using manufacturer specs read in October 2026.">
@@ -692,6 +697,16 @@
               <summary>What litter do I need?</summary>
               <p>Most rotating models are built for clumping clay litter. Crystal and pellet litters may not sift properly. Check the maker's guidance.</p>
             </details>
+          </section>
+
+          <!-- SECTION: MORE MODELS BY THE NUMBERS -->
+          <section class="content-section" id="more-models">
+            <h2>More models by the numbers</h2>
+            <ul style="padding-left: 20px; margin: 0 0 24px; line-height: 1.8;">
+              <li><a href="/products/petkit-purobot-max-3" style="color: var(--color-primary); font-weight: 600; text-decoration: underline;">PETKIT Purobot Max 3 specs</a></li>
+              <li><a href="/products/catlink-scooper-pro-ultra" style="color: var(--color-primary); font-weight: 600; text-decoration: underline;">CATLINK Scooper Pro Ultra specs</a></li>
+              <li><a href="/tools/litter-box-finder" style="color: var(--color-primary); font-weight: 600; text-decoration: underline;">Filter all 13 models in the litter box finder</a></li>
+            </ul>
           </section>
 
         </div><!-- /.guide-main-col -->

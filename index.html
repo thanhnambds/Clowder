@@ -4,13 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-G1Z43N7MKG"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
 
-    gtag('config', 'G-G1Z43N7MKG');
+    if (location.hostname === 'www.clowderhub.com') {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-G1Z43N7MKG';
+      document.head.appendChild(s);
+      gtag('config', 'G-G1Z43N7MKG');
+    }
   </script>
   <title>ClowderHub: Automatic Litter Box Comparisons</title>
   <meta name="description" content="Compare automatic litter boxes by opening size, cat weight, bin life, noise and price. Every figure links to the maker's page.">
@@ -178,6 +183,7 @@
           <button type="submit" class="hp-btn hp-btn-main">Find matches</button>
         </div>
         <p class="hp-finder-note">Filters 13 models by the maker's published numbers. We don't test litter boxes.</p>
+        <p style="margin: 10px 0 0; font-size: 14px;"><a href="/tools/litter-box-finder" style="color: var(--hp-teal); font-weight: 600; text-decoration: underline;">See all 13 models in the litter box finder</a></p>
       </form>
     </div>
   </section>
